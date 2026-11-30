@@ -9,7 +9,10 @@ const root = new URL('..', import.meta.url).pathname
 
 test('the old host redirects permanently to the same path on the new one', () => {
   const { redirects } = JSON.parse(readFileSync(join(root, 'vercel.json'), 'utf8'))
+  const has = [{ type: 'host', value: 'benchmarks.hindsight.vectorize.io' }]
   assert.deepEqual(redirects, [
+    // '/:path*' does not match the bare homepage on Vercel, so '/' has its own rule.
+    { source: '/', has, destination: 'https://benchmarks.hindsight.ai/', permanent: true },
     {
       source: '/:path*',
       has: [{ type: 'host', value: 'benchmarks.hindsight.vectorize.io' }],
