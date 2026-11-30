@@ -6,7 +6,8 @@
     "dev": "next dev -p 9998",
     "build": "next build",
     "start": "next start -p 9998",
-    "lint": "next lint"
+    "lint": "next lint",
+    "test": "node --test tests/*.test.mjs"
   },
   "dependencies": {
     "clsx": "^2.1.1",

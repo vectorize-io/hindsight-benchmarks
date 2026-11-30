@@ -1,10 +1,11 @@
 import { FAMILIES } from '@/lib/models'
 import type { MetadataRoute } from 'next'
+import { SITE_URL } from '@/lib/site'
 import { BOARDS, USE_CASES } from '@/lib/data'
 
 export const dynamic = 'force-static'
 
-const siteUrl = 'https://benchmarks.hindsight.vectorize.io'
+const siteUrl = SITE_URL
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const pages = ['', '/benchmarks', '/leaderboards', '/models', ...FAMILIES.map((f) => `/models/${f.id}`), ...[...BOARDS, ...USE_CASES].map((b) => `/leaderboards/${b.id}`)]

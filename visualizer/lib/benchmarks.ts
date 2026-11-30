@@ -5,7 +5,7 @@ import DATA from './benchmarks.json'
 import CODING from './coding-agents.json'
 
 export const AMB_SITE = 'https://agentmemorybenchmark.ai'
-export const AMB_REPO = 'https://github.com/vectorize-io/agent-memory-benchmark'
+export const AMB_REPO = 'https://github.com/hindsightai/agent-memory-benchmark'
 
 type SplitScore = { score: number | null; own_language?: number; path?: string; avg_query_usd?: number; ingest_usd?: number }
 type Run = { memory_provider: string | null; answer_llm: string | null; judge_llm: string | null; description: string | null; splits: Record<string, SplitScore> }

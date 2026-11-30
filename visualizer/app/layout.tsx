@@ -3,6 +3,7 @@ import type { Metadata } from 'next'
 import { Space_Grotesk, Inter, JetBrains_Mono } from 'next/font/google'
 import { Navbar, themeScript } from '@/components/Navbar'
 import './globals.css'
+import { SITE_URL } from '@/lib/site'
 
 const spaceGrotesk = Space_Grotesk({
   subsets: ['latin'],
@@ -22,7 +23,7 @@ const jetbrainsMono = JetBrains_Mono({
   weight: ['400', '500'],
 })
 
-const siteUrl = 'https://benchmarks.hindsight.vectorize.io'
+const siteUrl = SITE_URL
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
@@ -73,7 +74,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       <head>
         <Script
           defer
-          src="https://analytics.hindsight.vectorize.io/script.js"
+          src="https://analytics.hindsight.ai/script.js"
           data-website-id="e59d3201-3a11-46e3-b48f-895f12d148fb"
           strategy="afterInteractive"
         />
@@ -84,10 +85,10 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         {children}
         <footer className="border-t border-border mt-24">
           <div className="max-w-6xl mx-auto px-4 py-10 flex flex-col sm:flex-row gap-4 sm:items-center justify-between text-sm text-muted-foreground">
-            <span>© 2026 Vectorize. Hindsight is open source under the MIT license.</span>
+            <span>© 2026 Vectorize AI, Inc. Hindsight is open source under the MIT license.</span>
             <div className="flex gap-5">
-              <a className="hover:text-foreground" href="https://hindsight.vectorize.io/">Docs</a>
-              <a className="hover:text-foreground" href="https://github.com/vectorize-io/hindsight-benchmarks">Benchmark code</a>
+              <a className="hover:text-foreground" href="https://hindsight.ai/oss/">Docs</a>
+              <a className="hover:text-foreground" href="https://github.com/hindsightai/hindsight-benchmarks">Benchmark code</a>
               <a className="hover:text-foreground" href="https://agentmemorybenchmark.ai">Agent Memory Benchmark</a>
             </div>
           </div>
