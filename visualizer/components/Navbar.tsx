@@ -8,7 +8,7 @@ import { ArrowUpRight, Moon, Sun } from 'lucide-react'
 // The docs site's top bar (hindsight-docs/src/css/custom.css): logo, Space
 // Grotesk links on a 4rem bar, the section you are in as gradient text on a
 // tinted surface, then GitHub, the theme toggle and the one call to action.
-const DOCS = 'https://hindsight.vectorize.io'
+const DOCS = 'https://hindsight.ai/oss'
 
 // This site's three sections, then Docs (leaves the site) after a separator.
 const LINKS = [
@@ -25,7 +25,7 @@ const linkClass =
 function useStars() {
   const [stars, setStars] = useState<string>()
   useEffect(() => {
-    fetch('https://api.github.com/repos/vectorize-io/hindsight')
+    fetch('https://api.github.com/repos/hindsightai/hindsight')
       .then((r) => r.json())
       .then((r) => typeof r.stargazers_count === 'number' && setStars(`${(r.stargazers_count / 1000).toFixed(1)}k`))
       .catch(() => {})
@@ -71,7 +71,7 @@ export function Navbar() {
         </div>
         <div className="ml-auto flex items-center gap-1">
           <a
-            href="https://github.com/vectorize-io/hindsight"
+            href="https://github.com/hindsightai/hindsight"
             className={`${linkClass} text-foreground hover:bg-secondary gap-1.5`}
             aria-label="Hindsight on GitHub"
           >
@@ -83,7 +83,7 @@ export function Navbar() {
           <ThemeToggle />
           <span className="hidden sm:block w-px h-5 bg-border mx-2" aria-hidden />
           <a
-            href="https://ui.hindsight.vectorize.io"
+            href="https://ui.hindsight.ai"
             className="hidden sm:inline-flex items-center h-8 px-3.5 rounded-lg font-heading font-bold text-sm text-white hover:brightness-110 transition"
             style={{ background: 'linear-gradient(90deg, #0074d9 0%, #009296 100%)' }}
           >

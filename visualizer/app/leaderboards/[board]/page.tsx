@@ -58,7 +58,7 @@ function UseCasePage({ u }: { u: UseCase }) {
   )
 }
 
-const AMB_REPO = 'https://github.com/vectorize-io/agent-memory-benchmark'
+const AMB_REPO = 'https://github.com/hindsightai/agent-memory-benchmark'
 
 
 // A model's logo by its name, for the coding and conversation tables.
