@@ -2,8 +2,24 @@
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "redirects": [
     {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "benchmarks.hindsight.vectorize.io"
+        }
+      ],
+      "destination": "https://benchmarks.hindsight.ai/",
+      "permanent": true
+    },
+    {
       "source": "/:path*",
-      "has": [{ "type": "host", "value": "benchmarks.hindsight.vectorize.io" }],
+      "has": [
+        {
+          "type": "host",
+          "value": "benchmarks.hindsight.vectorize.io"
+        }
+      ],
       "destination": "https://benchmarks.hindsight.ai/:path*",
       "permanent": true
     }
