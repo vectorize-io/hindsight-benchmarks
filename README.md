@@ -1,6 +1,6 @@
 # Hindsight Benchmarks
 
-The code and results behind [benchmarks.hindsight.vectorize.io](https://benchmarks.hindsight.vectorize.io).
+The code and results behind [benchmarks.hindsight.vectorize.io](https://benchmarks.hindsight.ai/).
 
 - **Benchmarks:** Hindsight as a whole on the [Agent Memory Benchmark](https://agentmemorybenchmark.ai): memory, and knowledge-bank search next to published numbers.
 - **Model leaderboards:** which LLM to run behind each Hindsight operation (retain, consolidation, reflect and refresh pages), with and without a decision model.
